@@ -1,4 +1,5 @@
-# Table of content
+**Table of content**
+
 [Instructions](#Instructions)
 
 [Templates](#Templates)
